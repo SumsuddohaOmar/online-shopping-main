@@ -1,0 +1,34 @@
+.my-navbar {
+  background-color: #ffffff;
+  color: black;
+}
+.my-navbar .navbar-toggler {
+  color: #111111;
+  background-color: transparent;
+  transition: 0.3s;
+}
+.my-navbar .navbar-toggler:hover {
+  color: white;
+  background-color: #ff4240;
+}
+.my-navbar .navbar-brand,
+.my-navbar .nav-link {
+  color: black;
+}
+.get-ticket {
+  background-color: #ff4240;
+  color: #ffffff;
+}
+
+.carousel-item img{
+    height: 550px;
+}
+
+@media (max-width: 767px) {
+  #navbarTogglerDemo01 .nav-link {
+    color: white;
+  }
+  .carousel-item img{
+    height: 200px;
+}
+}
