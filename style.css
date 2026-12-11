@@ -1,3 +1,7 @@
+.manrope {
+  font-family: "Manrope", sans-serif;
+  font-style: normal;
+}
 .my-navbar {
   background-color: #ffffff;
   color: black;
@@ -14,14 +18,18 @@
 .my-navbar .navbar-brand,
 .my-navbar .nav-link {
   color: black;
+  transition: 0.2s;
+}
+.my-navbar .nav-link:hover {
+  color: #ff4240;
 }
 .get-ticket {
   background-color: #ff4240;
   color: #ffffff;
 }
 
-.carousel-item img{
-    height: 550px;
+.carousel-item img {
+  height: 550px;
 }
 
 .carousel-overlay .carousel-overlay-controls {
@@ -40,8 +48,8 @@
   color: white;
 }
 .hero-arrow {
-  width: 36px;
-  height: 36px;
+  width: 40px;
+  height: 40px;
   border: 0;
   border-radius: 50%;
   background-color: #141318;
@@ -53,25 +61,110 @@
   color: #ffffff;
 }
 
+/* Club section */
+.club-sec {
+  margin-top: 80px;
+  padding: 50px;
+  border-top: 2px dashed rgba(19, 19, 24, 0.2);
+  border-bottom: 2px dashed rgba(19, 19, 24, 0.2);
+}
+.club-title p {
+  color: rgba(19, 19, 24, 0.6);
+}
+.ring {
+  display: block;
+  width: 110px;
+  height: 110px;
+}
+.ring circle {
+  fill: none;
+  stroke-width: 10;
+}
+.track {
+  stroke: #e8e8e8;
+}
+.bar {
+  stroke-linecap: round;
+  transform: rotate(60deg);
+  transform-origin: center;
+}
+.ring text {
+  font-size: 24px;
+  font-weight: 700;
+  fill: #111;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+.ring span {
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  font-weight: 700;
+  font-size: 22px;
+}
+
+/* For large screen */
+
 @media (min-width: 768px) {
   .carousel-overlay .carousel-overlay-controls {
     top: auto;
-    bottom: 16px;
-    left: 16px;
+    bottom: 20px;
+    left: 30px;
     justify-content: flex-start;
   }
+  .hero-box {
+    position: absolute;
+    width: 45%;
+    top: 350px;
+    left: 750px;
+  }
 }
+
+/* For phone screen */
+
 @media (max-width: 767px) {
-  #navbarTogglerDemo01{
-    width: 250px;
-  }
-  #navbarTogglerDemo01 .drawer-body{
-    display: flex;
-  }
   #navbarTogglerDemo01 .nav-link {
     color: black;
+    transition: 0.2s;
   }
-  .carousel-item img{
+  #navbarTogglerDemo01 .nav-link:hover {
+    color: #ff4240;
+  }
+  .carousel-item img {
     height: 200px;
-}
+  }
+  .carousel-overlay .carousel-overlay-controls {
+    top: -20px;
+    bottom: 25px;
+    left: 208px;
+  }
+  .club-sec {
+    margin-top: 80px;
+    padding: 20px;
+  }
+
+  .club-title {
+    width: 100%;
+  }
+  .club-title h1 {
+    font-weight: 700;
+    font-size: 28px;
+  }
+  .club-title p {
+    font-size: 15px;
+  }
+  .ring-des {
+    margin-bottom: 20px;
+  }
+  .ring-des h5 {
+    font-size: 20;
+    font-weight: 600;
+  }
+  .ring-des p {
+    font-size: 16px;
+  }
 }
